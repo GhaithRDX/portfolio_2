@@ -30,9 +30,12 @@ api_router = APIRouter(prefix="/api")
 async def root():
     return {"message": "Portfolio API is running", "status": "healthy"}
 
-# Include routers
-api_router.include_router(auth.router)
-api_router.include_router(portfolio.router)
+# Include routers  
+from routes.auth_routes import router as auth_router
+from routes.portfolio_routes import router as portfolio_router
+
+api_router.include_router(auth_router)
+api_router.include_router(portfolio_router)
 
 # Include the main router
 app.include_router(api_router)
