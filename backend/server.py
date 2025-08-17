@@ -5,8 +5,12 @@ from starlette.middleware.cors import CORSMiddleware
 import os
 import logging
 from pathlib import Path
+
+# Import our modules  
+import database
 from database import init_database
-from routes import auth, portfolio
+import routes.auth_routes as auth
+import routes.portfolio_routes as portfolio
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
