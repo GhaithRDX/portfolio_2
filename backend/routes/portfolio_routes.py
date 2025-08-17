@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 from typing import List
-from models import *
-from auth import get_current_user
-from database import DatabaseManager
+from ..models import *
+from ..auth import get_current_user
+from ..database import DatabaseManager
 
 router = APIRouter(tags=["Portfolio"])
 
