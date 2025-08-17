@@ -253,7 +253,7 @@ class DatabaseManager:
 # Initialize database with default data
 async def init_database():
     """Initialize database with default data."""
-    from auth import get_password_hash
+    from .auth import get_password_hash
     
     # Check if admin user exists, if not create default
     admin_exists = await admin_collection.find_one({"username": "Ghaith"})
