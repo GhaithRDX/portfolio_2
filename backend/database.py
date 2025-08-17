@@ -2,8 +2,8 @@ from motor.motor_asyncio import AsyncIOMotorClient
 from datetime import datetime
 from typing import Optional, List
 import os
-from models import *
-from auth import get_password_hash
+from .models import *
+from .auth import get_password_hash
 
 # MongoDB connection
 mongo_url = os.environ.get('MONGO_URL')
