@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 from datetime import timedelta
-from models import AdminLogin, AuthResponse, AdminUpdate
-from auth import verify_password, create_access_token, get_current_user, ACCESS_TOKEN_EXPIRE_MINUTES
-from database import DatabaseManager
+from ..models import AdminLogin, AuthResponse, AdminUpdate
+from ..auth import verify_password, create_access_token, get_current_user, ACCESS_TOKEN_EXPIRE_MINUTES
+from ..database import DatabaseManager
 
 router = APIRouter(prefix="/auth", tags=["Authentication"])
 
