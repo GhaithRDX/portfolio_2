@@ -9,8 +9,6 @@ from pathlib import Path
 # Import our modules  
 import database
 from database import init_database
-import routes.auth_routes as auth
-import routes.portfolio_routes as portfolio
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
