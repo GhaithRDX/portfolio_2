@@ -5,6 +5,19 @@ import os
 from models import *
 from auth import get_password_hash
 
+from motor.motor_asyncio import AsyncIOMotorClient
+from datetime import datetime
+from typing import Optional, List
+import os
+from pathlib import Path
+from dotenv import load_dotenv
+from models import *
+from auth import get_password_hash
+
+# Load environment variables
+ROOT_DIR = Path(__file__).parent
+load_dotenv(ROOT_DIR / '.env')
+
 # MongoDB connection
 mongo_url = os.environ.get('MONGO_URL')
 if not mongo_url:
